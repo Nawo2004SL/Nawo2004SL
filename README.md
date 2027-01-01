@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi there! 👋 I'm Nawodya Prabodhani
 
-<!--
-**Nawo2004SL/Nawo2004SL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **IT Undergraduate at SLIIT** | Year 2, Semester 2
 
-Here are some ideas to get you started:
+🌱 Aspiring Data Scientist passionate about exploring data, discovering insights, and solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+
+- 🎓 Currently pursuing BSc (Hons) in Information Technology at SLIIT.
+- 🎯 Interested in specializing in Data Science.
+- 🌱 Learning Python, SQL, Statistics, and Data Analytics.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🚀 Working towards building practical projects and improving my technical skills.
+
+## 🛠️ Technologies & Skills
+
+- **Programming:** Python, Java
+- **Database:** SQL
+- **Areas of Interest:** Data Science, Data Analytics, Machine Learning
+- **Currently Exploring:** Data Visualization and AI
+
+## 🎯 Career Goals
+
+My goal is to become a skilled Data Scientist by continuously learning, building projects, and gaining practical experience in data-driven problem solving.
+
+## 📫 Connect With Me
+
+- GitHub: [Nawo2004SL](https://github.com/Nawo2004SL)
+
+---
+
+⭐ *Always learning, always growing!*
